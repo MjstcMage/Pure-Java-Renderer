@@ -8,7 +8,6 @@ public class Main {
     private static final JSlider slider_x = new JSlider();
     private static final JSlider slider_y = new JSlider();
     private static final JPanel panel = new JPanel();
-    private static final Graphics2D gr = new Graphics2D();
 
     public static void main(String[] args) {
         frame.setSize(600,600);
